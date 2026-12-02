@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { ArticleLayout } from "../../components/ArticleLayout";
 import { ComparisonTable } from "../../components/ComparisonTable";
+import { PrPartnerLink } from "../../components/PrPartnerLink";
 import { RankingTable } from "../../components/RankingTable";
 import { FAQ, FaqJsonLd, FaqItem } from "../../components/FAQ";
 import { PROVIDERS, getTopProviders } from "../../lib/providers";
@@ -73,6 +74,7 @@ export default function Page() {
       <div className="not-prose my-6">
         <ComparisonTable providers={PROVIDERS} />
       </div>
+      <PrPartnerLink />
 
       <h2>業者選びで必ず確認したい6つのポイント</h2>
       <h3>1. 鳥獣保護管理法への対応</h3>

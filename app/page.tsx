@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ARTICLES } from "./lib/articles";
 import { getTopProviders, PROVIDERS } from "./lib/providers";
 import { ComparisonTable } from "./components/ComparisonTable";
+import { PrPartnerLink } from "./components/PrPartnerLink";
 import { RankingTable } from "./components/RankingTable";
 import { RegionList } from "./components/RegionList";
 import { CTAButton, PhoneCTA } from "./components/CTAButton";
@@ -146,6 +147,7 @@ export default function Home() {
             気になる業者を素早く比較できます
           </p>
           <ComparisonTable providers={PROVIDERS} />
+          <PrPartnerLink />
         </div>
       </section>
 
